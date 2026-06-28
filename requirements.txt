@@ -1,0 +1,33 @@
+# Python dependencies for the LOCAL (CPU) notebooks:
+#   a1_birdnet_logreg, a2_adapter_finetune, b1_emb_smote, b1_gen_sampler,
+#   b2_smote_adapter, b2_gen_adapter, and all eda/ notebooks.
+#
+# Install with:  pip install -r requirements.txt
+# Tested with Python 3.10+. Versions are pinned loosely; the latest releases
+# compatible with your Python should work.
+
+# Core scientific stack
+numpy>=1.24
+pandas>=2.0
+scipy>=1.10
+scikit-learn>=1.3
+
+# Audio I/O and feature extraction
+librosa>=0.10
+soundfile>=0.12
+
+# BirdNET embeddings (pulls in the TFLite interpreter)
+birdnetlib>=0.17
+tensorflow>=2.13          # provides tensorflow.lite.python.interpreter.Interpreter
+
+# Embedding-space augmentation (SMOTE)
+imbalanced-learn>=0.11
+
+# Plotting (used by the eda/ figure notebooks)
+matplotlib>=3.7
+seaborn>=0.12
+
+# Notebook runtime + progress bars
+jupyter>=1.0
+notebook>=7.0
+tqdm>=4.65

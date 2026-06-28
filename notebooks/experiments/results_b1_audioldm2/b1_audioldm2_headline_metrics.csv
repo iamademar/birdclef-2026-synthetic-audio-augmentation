@@ -1,0 +1,2 @@
+split,macro_auc,top1_acc,top5_recall,n_generated_used
+focal,0.9463371489415091,0.7955855475889216,0.903697455363419,800

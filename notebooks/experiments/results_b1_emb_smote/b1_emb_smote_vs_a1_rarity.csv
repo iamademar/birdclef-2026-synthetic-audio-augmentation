@@ -1,0 +1,5 @@
+bucket,n_classes,A1_auc,B1_auc,delta
+1-sample (forced val),4,0.6577,0.659,0.0014
+<=5 train,12,0.6936,0.8771,0.1835
+<=10 train,19,0.792,0.9092,0.1171
+all classes,203,0.9429,0.9539,0.011

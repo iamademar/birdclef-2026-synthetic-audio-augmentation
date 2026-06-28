@@ -1,0 +1,5 @@
+filename,true_label,top1_pred,top1_prob,correct
+116570/iNat1460166.ogg,116570,65377,0.433,False
+23150/iNat1243039.ogg,23150,22973,0.982,False
+23724/iNat249321.ogg,23724,greani1,0.766,False
+516975/iNat22239.ogg,516975,whtdov,0.919,False

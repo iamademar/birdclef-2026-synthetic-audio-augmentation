@@ -1,0 +1,5 @@
+filename,true_label,true_taxon,top1_pred,pred_taxon,top1_prob,true_class_prob,correct
+116570/iNat1460166.ogg,116570,Reptilia,horscr1,Aves,0.007,0.004,False
+23150/iNat1243039.ogg,23150,Amphibia,24285,Amphibia,0.012,0.0,False
+23724/iNat249321.ogg,23724,Amphibia,555145,Amphibia,0.012,0.0,False
+516975/iNat22239.ogg,516975,Mammalia,whtdov,Aves,0.008,0.004,False

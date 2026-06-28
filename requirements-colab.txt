@@ -1,0 +1,29 @@
+# Extra dependencies for the GPU / Colab notebooks:
+#   a2_efficientnet_colab, b2_efficientnet_colab,
+#   b1_audioldm2_colab, b_audioldm2_generate_colab.
+#
+# Google Colab preinstalls most of these (torch, torchvision, librosa, etc.);
+# this file documents the explicit dependencies the notebooks rely on and the
+# ones they `pip install` at runtime. Run on an A100 or L4 GPU runtime.
+#
+# Install with:  pip install -r requirements-colab.txt
+
+# Deep learning backbone (fine-tuned EfficientNet)
+torch>=2.0
+torchvision>=0.15
+timm>=0.9                 # ImageNet-pretrained EfficientNet
+
+# Audio I/O and feature extraction
+librosa>=0.10
+soundfile>=0.12
+numpy>=1.24
+pandas>=2.0
+
+# AudioLDM 2 text-to-audio diffusion (synthetic clip generation)
+diffusers>=0.27
+transformers>=4.38
+accelerate>=0.27
+peft>=0.10
+
+# Kaggle CLI for downloading the BirdCLEF-2026 dataset inside Colab
+kaggle>=1.6

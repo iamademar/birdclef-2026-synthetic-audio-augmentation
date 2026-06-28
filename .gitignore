@@ -1,0 +1,29 @@
+# --- Dataset (download separately; see data/README.md) ---
+notebooks/data/
+**/cache_a1/
+*.zip
+synth_audioldm2*
+
+# --- macOS / editor cruft ---
+.DS_Store
+.idea/
+.vscode/
+
+# --- Python ---
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+.venv*/
+venv/
+env/
+
+# --- LaTeX build artifacts ---
+report/_minted*/
+*.aux
+*.log
+*.fdb_latexmk
+*.fls
+*.out
+*.toc
+*.synctex.gz

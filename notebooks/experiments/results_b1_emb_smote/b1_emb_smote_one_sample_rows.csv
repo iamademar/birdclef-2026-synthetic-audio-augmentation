@@ -1,0 +1,5 @@
+filename,true_label,true_taxon,top1_pred,pred_taxon,top1_prob,true_class_prob,correct
+116570/iNat1460166.ogg,116570,Reptilia,limpki,Aves,0.711,0.006,False
+23150/iNat1243039.ogg,23150,Amphibia,ruther1,Aves,0.514,0.5,False
+23724/iNat249321.ogg,23724,Amphibia,limpki,Aves,0.657,0.5,False
+516975/iNat22239.ogg,516975,Mammalia,whtdov,Aves,0.994,0.003,False

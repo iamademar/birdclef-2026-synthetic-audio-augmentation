@@ -1,0 +1,5 @@
+bucket,A1->B1 (frozen+synth),A2->B2 (finetuned+synth),interaction
+1-sample (forced val),0.0014,0.0041,0.0027
+<=5 train,0.1835,0.2091,0.0256
+<=10 train,0.1171,0.123,0.0059
+all classes,0.011,0.0113,0.0003

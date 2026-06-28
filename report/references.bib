@@ -1,0 +1,253 @@
+% References for COMPX525 Assignment 2 report.
+% All 15 entries are verified in research/solutions_papers_table.md §5 and
+% research/related_work.md. Do not add entries outside this set.
+
+% ----- Bioacoustic embeddings & transfer learning (D1) -----
+
+@article{kahl2021birdnet,
+  author  = {Kahl, Stefan and Wood, Connor M. and Eibl, Maximilian and Klinck, Holger},
+  title   = {{BirdNET}: A deep learning solution for avian diversity monitoring},
+  journal = {Ecological Informatics},
+  year    = {2021},
+  volume  = {61},
+  pages   = {101236},
+  doi     = {10.1016/j.ecoinf.2021.101236}
+}
+
+@article{ghani2023embeddings,
+  author  = {Ghani, Burooj and Denton, Tom and Kahl, Stefan and Klinck, Holger},
+  title   = {Global birdsong embeddings enable superior transfer learning for bioacoustic classification},
+  journal = {Scientific Reports},
+  year    = {2023},
+  volume  = {13},
+  pages   = {22876},
+  doi     = {10.1038/s41598-023-49989-z}
+}
+
+@article{vanmerrienboer2025perch,
+  author  = {van Merri{\"e}nboer, Bart and Dumoulin, Vincent and Hamer, Jenny and Harrell, Lauren and Burns, Andrea and Denton, Tom},
+  title   = {{Perch 2.0: The Bittern Lesson for Bioacoustics}},
+  journal = {arXiv preprint arXiv:2508.04665},
+  year    = {2025},
+  eprint  = {2508.04665},
+  url     = {https://arxiv.org/abs/2508.04665}
+}
+
+
+@article{hagiwara2022beans,
+  author  = {Hagiwara, Masato and Hoffman, Benjamin and Liu, Jen-Yu and Cusimano, Maddie and Effenberger, Felix and Zacarian, Katie},
+  title   = {{BEANS: The Benchmark of Animal Sounds}},
+  booktitle={ICASSP 2023-2023 IEEE International Conference on Acoustics, Speech and Signal Processing (ICASSP)},
+  pages={1--5},
+  year={2023},
+  organization={IEEE},
+  doi = {10.1109/ICASSP49357.2023.10096686}
+}
+
+@inproceedings{rauch2024birdset,
+  author  = {Rauch, Lukas and Schwinger, Raphael and Wirth, Moritz and Heinrich, Ren{\'e} and Huseljic, Denis and Herde, Marek and Lange, Jan and Kahl, Stefan and Sick, Bernhard and Tomforde, Sven and Scholz, Christoph},
+  title   = {{BirdSet: A Dataset and Benchmark for Classification in Avian Bioacoustics}},
+  booktitle={International Conference on Learning Representations},
+  volume={2025},
+  pages={29482--29520},
+  url = {https://proceedings.iclr.cc/paper_files/paper/2025/file/484d254ff80e99d543159440a06db0de-Paper-Conference.pdf},
+  year={2025}
+}
+
+% ----- BirdCLEF lineage & domain shift (D2) -----
+
+@inproceedings{kahl2024birdclef,
+  author    = {Kahl, Stefan and Denton, Tom and Klinck, Holger and Ramesh, Vijay and Joshi, Viral and Srivathsa, Meghana and Anand, Akshay and Arvind, Chiti and Cp, Harikrishnan and Sawant, Suyash and Glotin, Herv{\'e} and Go{\"e}au, Herv{\'e} and Vellinga, Willem-Pier and Planqu{\'e}, Robert and Joly, Alexis},
+  title     = {{Overview of BirdCLEF 2024: Acoustic identification of under-studied bird species in the Western Ghats}},
+  booktitle= {Conference and Labs of the Evaluation Forum (CLEF 2024)},
+  pages={1948--1957},
+  year={2024},
+  url       = {https://ceur-ws.org/Vol-3740/paper-184.pdf}
+} 
+
+@inproceedings{canas2025birdclef,
+  author    = {Ca{\~n}as, Juan Sebasti{\'a}n and others},
+  title     = {{Overview of BirdCLEF+ 2025: Multi-Taxonomic Sound Identification in the Middle Magdalena, Colombia}},
+  booktitle = {CLEF 2025 Working Notes (CEUR-WS)},
+  year      = {2025},
+  url       = {https://www.researchgate.net/publication/396180283_Overview_of_BirdCLEF_2025_Multi-Taxonomic_Sound_Identification_in_the_Middle_Magdalena_Colombia}
+}
+
+% ----- Fine-tuning vs frozen features under shift (D3) -----
+
+@inproceedings{kumar2022finetuning,
+  author    = {Kumar, Ananya and Raghunathan, Aditi and Jones, Robbie and Ma, Tengyu and Liang, Percy},
+  title     = {Fine-Tuning can Distort Pretrained Features and Underperform Out-of-Distribution},
+  booktitle = {International Conference on Learning Representations (ICLR)},
+  year      = {2022},
+  eprint    = {2202.10054},
+  url       = {https://arxiv.org/abs/2202.10054}
+}
+
+@inproceedings{yosinski2014transferable,
+  author    = {Yosinski, Jason and Clune, Jeff and Bengio, Yoshua and Lipson, Hod},
+  title     = {How transferable are features in deep neural networks?},
+  journal={Advances in neural information processing systems},
+  volume={27},
+  year={2014},
+  publisher = {Curran Associates, Inc.},
+  url       = {https://proceedings.neurips.cc/paper_files/paper/2014/file/532a2f85b6977104bc93f8580abbb330-Paper.pd}
+}
+
+@inproceedings{kornblith2019transfer,
+  author    = {Kornblith, Simon and Shlens, Jonathon and Le, Quoc V.},
+  title     = {{Do Better ImageNet Models Transfer Better?}},
+  booktitle = {IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)},
+  year      = {2019},
+  url       = {https://openaccess.thecvf.com/content_CVPR_2019/html/Kornblith_Do_Better_ImageNet_Models_Transfer_Better_CVPR_2019_paper.html}
+}
+
+@inproceedings{tan2019efficientnet,
+  author    = {Tan, Mingxing and Le, Quoc V.},
+  title     = {{EfficientNet: Rethinking Model Scaling for Convolutional Neural Networks}},
+  booktitle = 	 {Proceedings of the 36th International Conference on Machine Learning},
+  year      = {2019},
+  editor = 	 {Chaudhuri, Kamalika and Salakhutdinov, Ruslan},
+  volume = 	 {97},
+  series = 	 {Proceedings of Machine Learning Research},
+  month = 	 {09--15 Jun},
+  publisher =    {PMLR},
+  pdf = 	 {http://proceedings.mlr.press/v97/tan19a/tan19a.pdf},
+  url = 	 {https://proceedings.mlr.press/v97/tan19a.html},
+}
+
+@inproceedings{sun2016coral,
+  author    = {Sun, Baochen and Feng, Jiashi and Saenko, Kate},
+  title     = {Return of Frustratingly Easy Domain Adaptation},
+  booktitle = {AAAI Conference on Artificial Intelligence},
+  year      = {2016},
+  eprint    = {1511.05547},
+  url       = {https://arxiv.org/abs/1511.05547}
+}
+
+% ----- Synthetic data & augmentation for rare classes (D4) -----
+
+@article{chawla2002smote,
+  author={Chawla, Nitesh V and Bowyer, Kevin W and Hall, Lawrence O and Kegelmeyer, W Philip},
+  title   = {{SMOTE: Synthetic Minority Over-sampling Technique}},
+  journal = {Journal of Artificial Intelligence Research},
+  year    = {2002},
+  volume  = {16},
+  pages   = {321--357},
+  doi     = {10.1613/jair.953}
+}
+
+@article{zhang2018mixup,
+  author    = {Zhang, Hongyi and Cisse, Moustapha and Dauphin, Yann N. and Lopez-Paz, David},
+  title     = {{mixup: Beyond Empirical Risk Minimization}},
+  booktitle = {International Conference on Learning Representations (ICLR)},
+  year      = {2017},
+  eprint    = {1710.09412},
+  url       = {https://arxiv.org/abs/1710.09412}
+}
+
+
+@article{park2019specaugment,
+  author    = {Park, Daniel S. and Chan, William and Zhang, Yu and Chiu, Chung-Cheng and Zoph, Barret and Cubuk, Ekin D. and Le, Quoc V.},
+  title     = {{SpecAugment: A Simple Data Augmentation Method for Automatic Speech Recognition}},
+  booktitle = {Interspeech},
+  year      = {2019},
+  eprint    = {1904.08779},
+  url       = {https://arxiv.org/abs/1904.08779}
+}
+
+@article{liu2023audioldm2,
+  author={Liu, Haohe and Yuan, Yi and Liu, Xubo and Mei, Xinhao and Kong, Qiuqiang and Tian, Qiao and Wang, Yuping and Wang, Wenwu and Wang, Yuxuan and Plumbley, Mark D.},
+  journal={IEEE/ACM Transactions on Audio, Speech, and Language Processing}, 
+  title={{AudioLDM 2: Learning Holistic Audio Generation With Self-Supervised Pretraining}}, 
+  year={2024},
+  volume={32},
+  number={},
+  pages={2871-2883},
+  keywords={Task analysis;Computational modeling;Music;Training;Semantics;Transformers;Predictive models;AIGC;Audio generation;diffusion model;self-supervised learning;speech synthesis},
+  doi={10.1109/TASLP.2024.3399607}
+}
+
+@article{borsos2022audiolm,
+  author={Borsos, Zalán and Marinier, Raphaël and Vincent, Damien and Kharitonov, Eugene and Pietquin, Olivier and Sharifi, Matt and Roblek, Dominik and Teboul, Olivier and Grangier, David and Tagliasacchi, Marco and Zeghidour, Neil},
+  journal={IEEE/ACM Transactions on Audio, Speech, and Language Processing}, 
+  title={{AudioLM: A Language Modeling Approach to Audio Generation}}, 
+  year={2023},
+  volume={31},
+  number={},
+  pages={2523-2533},
+  keywords={Semantics;Acoustics;Training;Computational modeling;Codecs;Predictive models;Task analysis;Computer generated music;speech synthesis},
+  doi={10.1109/TASLP.2023.3288409}
+}
+
+% ----- Synthetic-audio augmentation: empirical evidence (added from deep_research.md;
+@article{ghosh2024synthio,
+  author = {Ghosh, Sreyan and Kumar, Sonal and Kong, Zhifeng and Valle, Rafael and Catanzaro, Bryan and Manocha, Dinesh},
+  booktitle = {International Conference on Learning Representations},
+  editor = {Y. Yue and A. Garg and N. Peng and F. Sha and R. Yu},
+  pages = {66689--66711},
+  title = {{Synthio: Augmenting Small-Scale Audio Classification Datasets with Synthetic Data}},
+  url = {https://proceedings.iclr.cc/paper_files/paper/2025/file/a6e1f6963f65bcc4854691a15460dbd8-Paper-Conference.pdf},
+  volume = {2025},
+  year = {2025}
+}
+
+% Preprint (arXiv).
+@article{ronchini2024synthetic,
+  author  = {Ronchini, Francesca and Serizel, Romain and Cornell, Samuele and Wisdom, Scott and Hershey, John R. and Plakal, Manoj and Ellis, Daniel P. W.},
+  title   = {{Synthetic Training Set Generation Using Text-To-Audio Models for Environmental Sound Classification}},
+  journal = {arXiv preprint arXiv:2403.17864},
+  year    = {2024},
+  eprint  = {2403.17864},
+  url     = {https://arxiv.org/abs/2403.17864}
+}
+
+% Preprint (arXiv). Bird-specific diffusion generation.
+@article{birddiff2025,
+  author  = {Song, Tianyu and Ta, Ton Viet},
+  title   = {Towards High-Fidelity and Controllable Bioacoustic Generation via Enhanced Diffusion Learning},
+  journal = {arXiv preprint arXiv:2509.00318},
+  year    = {2025},
+  eprint  = {2509.00318},
+  url     = {https://arxiv.org/abs/2509.00318}
+}
+
+% Preprint (arXiv). Few-shot rare-species classification.
+@article{jana2025fewshot,
+  title={{An Automated Pipeline for Few-Shot Bird Call Classification: A Case Study with the Tooth-Billed Pigeon}}, 
+  author={Abhishek Jana and Moeumu Uili and James Atherton and Mark O'Brien and Joe Wood and Leandra Brickson},
+  year={2025},
+  eprint={2504.16276},
+  archivePrefix={arXiv},
+  primaryClass={cs.LG},
+  url={https://arxiv.org/abs/2504.16276}, 
+}
+
+% Peer-reviewed (Journal of Ornithology).
+@article{wood2024scores,
+  author  = {Wood, Connor M. and Kahl, Stefan},
+  title   = {Guidelines for appropriate use of {BirdNET} scores and other detector outputs},
+  journal = {Journal of Ornithology},
+  year    = {2024},
+  doi     = {10.1007/s10336-024-02144-5}
+}
+
+% Preprint (arXiv). Synthetic data for bioacoustic sound event detection.
+@article{hoffman2025synthetic,
+  author  = {Hoffman, Benjamin and others},
+  title   = {{Synthetic Data Enables Context-Aware Bioacoustic Sound Event Detection}},
+  journal = {arXiv preprint arXiv:2503.00296},
+  year    = {2025},
+  eprint  = {2503.00296},
+  url     = {https://arxiv.org/abs/2503.00296}
+}
+
+% Encyclopaedia entry. Background geography of the Pantanal wetland (size, seasonal flooding).
+@online{wikipedia_pantanal,
+  author       = {{Wikipedia contributors}},
+  title        = {Pantanal},
+  organization = {Wikipedia, The Free Encyclopedia},
+  year         = {2026},
+  url          = {https://en.wikipedia.org/wiki/Pantanal},
+  urldate      = {2026-06-15}
+}
